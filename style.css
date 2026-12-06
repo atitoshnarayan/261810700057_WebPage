@@ -1,0 +1,128 @@
+body {
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f6f1e9;
+    color: #2b2623;
+}
+
+#main-header {
+    background-color: #1b4332;
+    color: #fefae0;
+    padding: 36px 0;
+    border-bottom: 5px solid #d4a373;
+}
+
+.header-inner {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0 0 6px 0;
+}
+
+#main-header p {
+    margin: 0;
+    color: #e9edc9;
+}
+
+main {
+    width: 80%;
+    margin: 30px auto;
+}
+
+h2 {
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    color: rgb(164, 74, 63);
+    margin: 32px 0 18px 0;
+}
+
+h3 {
+    color: hsl(154, 43%, 24%);
+    margin-top: 0;
+}
+
+.intro-box p {
+    background-color: #fffdf9;
+    padding: 18px 22px;
+    border-radius: 12px;
+    border: 1px solid #e6ccb2;
+}
+
+.events-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.event-card {
+    flex: 1 1 240px;
+    background-color: #fffdf9;
+    border: 2px solid #d4a373;
+    border-radius: 14px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 5px 5px 0px #e6ccb2;
+}
+
+.action-bar {
+    text-align: center;
+    margin: 22px 0 10px 0;
+}
+
+button {
+    padding: 0.75em 1.6em;
+    border-radius: 30px;
+    border: none;
+    background-color: #1b4332;
+    color: #fefae0;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 6px 10px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #a44a3f;
+}
+
+button i {
+    margin-right: 8px;
+}
+
+.contact-section ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-section li {
+    background-color: #fffdf9;
+    border-left: 5px solid #1b4332;
+    padding: 10px 16px;
+    margin-bottom: 12px;
+    border-radius: 0 8px 8px 0;
+}
+
+.contact-section i {
+    color: #a44a3f;
+    margin-right: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    background-color: #e6dfd3;
+    border-top: 2px solid #d4a373;
+    color: #2b2623;
+}
